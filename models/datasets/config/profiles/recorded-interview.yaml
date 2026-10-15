@@ -1,0 +1,29 @@
+id: recorded-interview
+revision: "1.0"
+dataset_category: Recorded interview
+semantic_types:
+  - id: interview-recording
+    filename_patterns: ["*.wav", "*.flac", "*.mp3"]
+  - id: interview-transcript
+    filename_patterns: ["interview.txt", "*transcript*.txt", "*transcript*.pdf", "*transcript*.docx"]
+  - id: interview-guide
+    filename_patterns: ["*guide*.pdf", "*guide*.txt", "*guide*.docx"]
+requirements:
+  - id: recordings
+    label: Recordings
+    level: required
+    min_files: 1
+    semantic_types: [interview-recording]
+    help: Upload the recording of the interview.
+  - id: transcripts
+    label: Transcripts
+    level: optional
+    min_files: 0
+    semantic_types: [interview-transcript]
+    help: Add a written transcription of the interview, if available.
+  - id: guides
+    label: Interview guides
+    level: optional
+    min_files: 0
+    semantic_types: [interview-guide]
+    help: Add the questions or prompts used by the interviewer.

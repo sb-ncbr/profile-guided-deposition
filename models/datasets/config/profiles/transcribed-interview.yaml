@@ -1,0 +1,21 @@
+id: transcribed-interview
+revision: "1.0"
+dataset_category: Transcribed interview
+semantic_types:
+  - id: interview-transcript
+    filename_patterns: ["interview.txt", "*transcript*.txt", "*transcript*.pdf", "*transcript*.docx"]
+  - id: interview-guide
+    filename_patterns: ["*guide*.pdf", "*guide*.txt", "*guide*.docx"]
+requirements:
+  - id: transcripts
+    label: Transcripts
+    level: required
+    min_files: 1
+    semantic_types: [interview-transcript]
+    help: Provide a written transcription of the interview.
+  - id: guides
+    label: Interview guides
+    level: optional
+    min_files: 0
+    semantic_types: [interview-guide]
+    help: Add the questions or prompts used by the interviewer.

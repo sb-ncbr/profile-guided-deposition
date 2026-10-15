@@ -1,0 +1,9 @@
+- id: interview-recording
+  label: Interview recording
+  definition: A recording of an interview session.
+- id: interview-transcript
+  label: Interview transcript
+  definition: A written transcription of an interview session.
+- id: interview-guide
+  label: Interview guide
+  definition: The questions or prompts used by the interviewer.
