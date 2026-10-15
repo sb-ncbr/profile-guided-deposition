@@ -5,11 +5,12 @@ from __future__ import annotations
 
 from invenio_i18n import lazy_gettext as _
 from oarepo_model.api import model
-from oarepo_model.customizations import AddMetadataExport
+from oarepo_model.customizations import AddMetadataExport, PrependMixin
 from oarepo_model.datatypes.registry import from_yaml
 from oarepo_rdm.model.presets import rdm_complete_preset
 
 from .profiles.config import load_configuration
+from .profiles.schema import ProfileSchemaMixin
 from .serializers import DataCiteJSONSerializer
 
 # Stop at startup when the deposition configuration is invalid.
@@ -31,6 +32,7 @@ datasets_model = model(
     ],
     metadata_type="Metadata",
     customizations=[
+        PrependMixin("RecordSchema", ProfileSchemaMixin),
         # Add your customizations here, such as custom exports and class mixins. 
         # The list of available extensions is at https://github.com/oarepo/oarepo-model.
         # If you do not find a customization that suits your needs or need a
