@@ -1,0 +1,23 @@
+.profile-guided { color: #262626; }
+.profile-guided > label { display: block; font-weight: bold; margin-bottom: 6px; }
+.profile-guided select { padding: 9px; border: 1px solid #d4d4d5; border-radius: 4px; background: white; max-width: 100%; }
+.profile-guided h3 { margin-top: 24px; }
+.profile-guided h3 small { font-weight: normal; margin-left: 12px; }
+.profile-guided__requirements { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-bottom: 24px; }
+.profile-guided__requirements > div { display: grid; gap: 6px; padding: 14px; border: 1px solid #d4d4d5; border-radius: 4px; background: #f8f8f9; }
+.profile-guided__requirements .is-missing { border-color: #e0b4b4; background: #fff6f6; color: #9f3a38; }
+.profile-guided__requirements small { color: #595959; }
+.profile-guided__table-wrap { overflow-x: auto; margin-bottom: 20px; }
+.profile-guided__table-wrap table { border-collapse: collapse; width: 100%; }
+.profile-guided__table-wrap th, .profile-guided__table-wrap td { padding: 12px; text-align: left; border: 1px solid #d4d4d5; }
+.profile-guided__table-wrap th { background: #f8f8f9; }
+.profile-guided__table-wrap td:first-child { overflow-wrap: anywhere; }
+.profile-guided__table-wrap td label { display: block; margin-top: 8px; font-size: 12px; }
+.profile-guided__table-wrap td small { display: block; color: #9f3a38; }
+.profile-guided__chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.profile-guided__chips .profile-guided__count-satisfied { color: #167c38; align-self: center; }
+.profile-guided__chips button, .profile-guided__type { padding: 7px 10px; border: 1px solid #d4d4d5; border-radius: 16px; background: white; color: #595959; }
+.profile-guided__chips button { cursor: pointer; }
+.profile-guided__chips button[aria-pressed="true"], .profile-guided__type { border-color: #008691; background: #e8f5f5; color: #006169; font-weight: bold; }
+.profile-guided details { margin: 16px 0; }
+.profile-guided__publish-note { margin-top: 6px; color: #595959; font-size: 12px; }

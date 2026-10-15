@@ -1,5 +1,10 @@
 {% extends "oarepo_ui/deposit_create.html" %}
 
+{% block css %}
+  {{ super() }}
+  {{ webpack['datasets_deposit_form.css'] }}
+{% endblock %}
+
 {# Base template for {{model_name}} deposit create page.
    Extended by oarepo_ui.pages.DepositCreate JinjaX component.
 
