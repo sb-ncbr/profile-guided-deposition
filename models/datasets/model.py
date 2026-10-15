@@ -9,7 +9,11 @@ from oarepo_model.customizations import AddMetadataExport
 from oarepo_model.datatypes.registry import from_yaml
 from oarepo_rdm.model.presets import rdm_complete_preset
 
+from .profiles.config import load_configuration
 from .serializers import DataCiteJSONSerializer
+
+# Stop at startup when the deposition configuration is invalid.
+load_configuration()
 
 # TODO: Consider letting users add an image/icon for the model,
 # so that the deposit model selection page is more visually appealing.
