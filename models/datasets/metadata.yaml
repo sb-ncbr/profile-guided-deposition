@@ -9,3 +9,27 @@ Metadata:
       items:
         type: vocabulary
         vocabulary-type: languages
+    deposition_profile:
+      type: object
+      properties:
+        id:
+          type: keyword
+          searchable: false
+        revision:
+          type: keyword
+          searchable: false
+    file_annotations:
+      type: array
+      items:
+        type: object
+        properties:
+          file_key:
+            type: keyword
+            searchable: false
+          semantic_types:
+            type: array
+            items:
+              type: keyword
+              searchable: false
+          description:
+            type: fulltext
